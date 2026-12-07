@@ -1,0 +1,1 @@
+# AMALIY-MASHG-ULOT-TARQATMASI-Git-va-GitHub.com-bilan-ishlash
